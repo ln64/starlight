@@ -11,7 +11,7 @@ title: 往期资源获取
   <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAER6EhpvrSb54psqo7cIYfWpjHs9VAXqAACCCAAAjFS-VXfDxhImJB4YToE.png" alt="展示" width="350" />
 </p>
 
-找清水文，可以直接去百度或者https://8895.site/iiry搜，不用找我。
+找清水文，可以直接去百度或者https://8895.site/iiry 搜，不用找我。
 
 ---
 <p align="center">
